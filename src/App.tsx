@@ -43,6 +43,7 @@ const Strategies = React.lazy(() => import("./pages/Strategies.tsx"));
 const AgentMarketplace = React.lazy(() => import("./pages/AgentMarketplace.tsx"));
 const Guilds = React.lazy(() => import("./pages/Guilds.tsx"));
 const OracleConsensus = React.lazy(() => import("./pages/OracleConsensus.tsx"));
+const OraclePrediction = React.lazy(() => import("./pages/OraclePrediction.tsx"));
 const AgentProfile = React.lazy(() => import("./pages/AgentProfile.tsx"));
 const TelegramApp = React.lazy(() => import("./pages/TelegramApp.tsx"));
 const BreedingLab = React.lazy(() => import("./pages/BreedingLab.tsx"));
@@ -166,6 +167,7 @@ const App = () => (
                   <Route path="/discoveries" element={<Discoveries />} />
                   <Route path="/oracle" element={<Oracle />} />
                   <Route path="/oracle/consensus" element={<OracleConsensus />} />
+                  <Route path="/oracle/q/:slug" element={<OraclePrediction />} />
                   <Route path="/warnings" element={<Warnings />} />
                   <Route path="/deploy" element={<Deploy />} />
                   <Route path="/strategies" element={<Strategies />} />

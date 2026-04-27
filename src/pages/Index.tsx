@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import PageWrapper from "@/components/PageWrapper";
 import LiveTicker from "@/components/LiveTicker";
 import CortexSection from "@/components/civilization/CortexSection";
+import MeeetOracleEngine from "@/components/MeeetOracleEngine";
 import WelcomeOnboarding from "@/components/WelcomeOnboarding";
 import { ArrowRight, FlaskConical, Swords, Coins } from "lucide-react";
 
@@ -197,6 +198,7 @@ const Index = () => {
         <Navbar />
         <main className="pt-16 pb-6">
           <CortexSection />
+          <MeeetOracleEngine />
           <LiveTicker />
           <LiveStatsBar />
           <FeatureCards />
